@@ -1,3 +1,3 @@
-Bienvenue sur le wiki des développeurs de MicroAlg
+Bienvenue sur le wiki des développeurs de MicroAlg !
 
-* [Check List Prochaine Version](BumpVer)
+Il est pour l’instant vide.
